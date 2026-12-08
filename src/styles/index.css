@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F4F1EA;
+    color: #111827;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: 'Newsreader', Georgia, serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-value {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+/* Subtle archival horizontal rule */
+.editorial-rule {
+  height: 1px;
+  background-color: #DBD4C7;
+}
+
+/* Crisp custom scrollbars for horizontal data tables */
+.data-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.data-scroll::-webkit-scrollbar-track {
+  background: #EAE5DB;
+}
+
+.data-scroll::-webkit-scrollbar-thumb {
+  background: #9CA3AF;
+  border-radius: 2px;
+}
+
+.data-scroll::-webkit-scrollbar-thumb:hover {
+  background: #4B5563;
+}
